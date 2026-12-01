@@ -5,6 +5,7 @@
 
 ## Bibliographic data
 
+- **Timespan of the events described:** 1128–1317/1318 (core period); context: 780 (first mention of "Leiningen") to 1789 (end of the counts' rule; outlook), plus panel topics up to 1467 and the 2023 anniversary planning
 - **Title (German original):** *Kaiser und Könige und eine Säule ihrer Macht: Die Grafen von Leiningen bis zur Teilung von 1317/1318* (English: "Emperors and Kings and a Pillar of Their Power: The Counts of Leiningen up to the Partition of 1317/1318")
 - **Author:** Reinhold Höhn
 - **Published in:** Pirmin Spieß (ed.), *kur – pfälzisches Kaleidoskop*, Briefe aus dem Haus der Geschichte, Series G, No. 5, Neustadt an der Weinstraße 2022, pp. 35–80 (ISBN 978-3-942189-35-4)

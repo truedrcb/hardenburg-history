@@ -4,10 +4,13 @@ Common, language-independent reference list. Entries may point to documents in a
 
 Gemeinsame, sprachunabhängige Quellenliste. / Common language-independent list. / Общий языконезависимый список источников.
 
+Every entry states the **timespan of the events** it describes (core period and wider context), separately from its publication year. / Jeder Eintrag nennt den **Zeitraum der beschriebenen Ereignisse** (Kernzeit und weiterer Kontext), getrennt vom Erscheinungsjahr. / В каждой записи указан **период описываемых событий** (основной и более широкий контекст), отдельно от года издания.
+
 [Home / Startseite / Главная](README.md)
 
 ## REF-001
 
+- **Timespan of events / Zeitraum der Ereignisse / Период событий:** 1128–1317/1318 (core / Kernzeit / основной период); context / Kontext / контекст: 780 (first mention of Leiningen) – 1789 (end of the counts' rule; outlook), exhibition-related items up to 1467 and a 2023 anniversary plan
 - **Author / Autor / Автор:** Reinhold Höhn
 - **Title / Titel / Название:** *Kaiser und Könige und eine Säule ihrer Macht: Die Grafen von Leiningen bis zur Teilung von 1317/1318*
 - **Published in / Erschienen in / Издание:** Pirmin Spieß (Hrsg.), *kur – pfälzisches Kaleidoskop*, Briefe aus dem Haus der Geschichte, Reihe G, Nr. 5, Stiftung zur Förderung der pfälzischen Geschichtsforschung, Neustadt an der Weinstraße, 2022, S. 35–80, ISBN 978-3-942189-35-4

@@ -5,6 +5,7 @@
 
 ## Bibliografische Angaben
 
+- **Zeitraum der beschriebenen Ereignisse:** 1128–1317/1318 (Kernzeit); Kontext: 780 (erste Nennung „Leiningen“) bis 1789 (Ende der Herrschaft der Grafen; Ausblick), dazu Tafelthemen bis 1467 und die Jubiläumsplanung 2023
 - **Titel:** *Kaiser und Könige und eine Säule ihrer Macht: Die Grafen von Leiningen bis zur Teilung von 1317/1318*
 - **Autor:** Reinhold Höhn
 - **Erschienen in:** Pirmin Spieß (Hrsg.), *kur – pfälzisches Kaleidoskop*, Briefe aus dem Haus der Geschichte, Reihe G, Nr. 5, Neustadt an der Weinstraße 2022, S. 35–80 (ISBN 978-3-942189-35-4)
