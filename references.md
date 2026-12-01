@@ -6,7 +6,6 @@ Gemeinsame, sprachunabhängige Quellenliste. / Common language-independent list.
 
 [Home / Startseite / Главная](README.md)
 
-<a id="ref-001"></a>
 ## REF-001
 
 - **Author / Autor / Автор:** Reinhold Höhn
